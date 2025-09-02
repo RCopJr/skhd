@@ -1,0 +1,17 @@
+# 🔹 Halves (float + snap)
+ctrl + alt - left  : yabai -m window --toggle float; yabai -m window --grid 1:2:0:0:1:1   # left half
+ctrl + alt - right : yabai -m window --toggle float; yabai -m window --grid 1:2:1:0:1:1   # right half
+ctrl + alt - up    : yabai -m window --toggle float; yabai -m window --grid 2:1:0:0:1:1   # top half
+ctrl + alt - down  : yabai -m window --toggle float; yabai -m window --grid 2:1:0:1:1:1   # bottom half
+
+# 🔹 Quarters (float + snap)
+ctrl + alt - u : yabai -m window --toggle float; yabai -m window --grid 2:2:0:0:1:1   # top left
+ctrl + alt - i : yabai -m window --toggle float; yabai -m window --grid 2:2:1:0:1:1   # top right
+ctrl + alt - j : yabai -m window --toggle float; yabai -m window --grid 2:2:0:1:1:1   # bottom left
+ctrl + alt - k : yabai -m window --toggle float; yabai -m window --grid 2:2:1:1:1:1   # bottom right
+
+# 🔹 Fullscreen
+ctrl + alt - return : yabai -m window --toggle float; yabai -m window --grid 1:1:0:0:1:1   # maximize
+
+# 🔹 Centered floating window
+ctrl + alt - c : yabai -m window --toggle float; yabai -m window --grid 4:4:1:1:2:2
